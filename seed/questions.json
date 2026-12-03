@@ -1,0 +1,542 @@
+[
+  {
+    "category": "Ekonomi",
+    "source_number": 1,
+    "subcategory": "WARUNG DAN USAHA",
+    "question_text": "Jumlah warung kelontong",
+    "operational_definition": "Warung kelontong adalah warung yang menjual berbagai produk kebutuhan sehari-hari yang terletak di area pemukiman warga dan dimiliki oleh perorangan dengan kapasitas warung relatif kecil dan persediaan barang terbatas. Tidak termasuk mini market.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 9
+  },
+  {
+    "category": "Ekonomi",
+    "source_number": 2,
+    "subcategory": "WARUNG DAN USAHA",
+    "question_text": "Jumlah usaha sektor kuliner",
+    "operational_definition": "Usaha Sektor Kuliner adalah aktivitas usaha komersial yang menyediakan jasa pelayanan makanan dan minuman bagi umum dengan bangunan permanen. Contoh: warteg, catering, warung nasi, restoran, dapur untuk penjualan makanan/online, dapur MBG (SPPG) dsb.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 9
+  },
+  {
+    "category": "Ekonomi",
+    "source_number": 3,
+    "subcategory": "WARUNG DAN USAHA",
+    "question_text": "Jumlah usaha sektor non kuliner",
+    "operational_definition": "Usaha Sektor Non Kuliner adalah aktivitas usaha komersial yang menyediakan jasa pelayanan selain makanan dan minuman dengan bangunan permanen. Contoh: barber shop,sablon, salon, perias, penjahit, pengrajin, bengkel, service elektronik, tukang pijit, dan usaha lainnya.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 9
+  },
+  {
+    "category": "Ekonomi",
+    "source_number": 4,
+    "subcategory": "PKL DAN KOPERASI",
+    "question_text": "Jumlah Pedagang Kaki Lima (PKL)",
+    "operational_definition": "Pedagang kaki lima (PKL) adalah pelaku usaha yang melakukan kegiatan perdagangan barang dan/atau jasa secara informal, menggunakan sarana usaha yang mudah dipindahkan (tidak permanen), serta memanfaatkan ruang publik atau fasilitas umum sebagai lokasi usaha. PKL yang menjajakan produknya secara berkeliling tidak termasuk ke dalam definisi PKL yang dimaksud. PKL yang dihitung adalah yang berjualan di lokasi RT setempat, meskipun pedagang tidak memiliki KTP di RT setempat/KTP Luar Kota Bandung.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 10
+  },
+  {
+    "category": "Ekonomi",
+    "source_number": 5,
+    "subcategory": "PKL DAN KOPERASI",
+    "question_text": "Jumlah Koperasi Aktif",
+    "operational_definition": "Koperasi aktif adalah koperasi yang masih menjalankan usaha/ beroperasi selama 1 tahun terakhir, dapat berbadan hukum/ tidak berbadan hukum. Tidak Termasuk Koperasi Merah Putih. Contoh koperasi simpan pinjam, koperasi pegawai, koperasi serba usaha.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 10
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 1,
+    "subcategory": "PENERANGAN JALAN UMUM",
+    "question_text": "Total jumlah Penerangan Jalan Umum (PJU) yang berfungsi dan tidak berfungsi",
+    "operational_definition": "Penerangan Jalan Umum (PJU) adalah penerangan yang mendukung keselamatan & kelancaran lalu lintas kendaraan serta pejalan kaki di jalan umum dengan lebar jalan lebih dari 4 meter. PJU dapat milik Pemerintah/masyarakat/ lainnya. Total PJU adalah seluruh jumlah PJU berfungsi dan PJU tidak berfungsi dengan baik (seperti lampu tidak menyala, mati, pecah,dan sebagainya).",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 11
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 2,
+    "subcategory": "PENERANGAN JALAN UMUM",
+    "question_text": "Jumlah Penerangan Jalan Umum (PJU) yang Tidak Berfungsi",
+    "operational_definition": "Penerangan Jalan Umum (PJU) adalah penerangan yang mendukung keselamatan & kelancaran lalu lintas kendaraan serta pejalan kaki di jalan umum dengan lebar jalan lebih dari 4 meter. PJU dapat milik Pemerintah/masyarakat/ lainnya. PJU yang Tidak Berfungsi seperti lampu tidak menyala, mati, pecah, dan sebagainya sehingga tidak mampu memberikan pencahayaan pada malam hari atau saat kondisi cuaca buruk.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 11
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 3,
+    "subcategory": "PENERANGAN JALAN LINGKUNGAN",
+    "question_text": "Total Penerangan Jalan Lingkungan (PJL) yang berfungsi dan tidak berfungsi",
+    "operational_definition": "Penerangan Jalan Lingkungan (PJL) adalah penerangan jalan lingkungan yang memiliki lebar kurang dari 4 meter, terletak di kawasan pemukiman/perumahan. Perencanaan, pengadaan, pemasangan, pemeliharaan serta pembayaran rekeningnya dilakukan oleh Pemerintah Daerah sesuai kewenangannya atau swadaya warga. Total PJL adalah jumlah seluruh PJL berfungsi dan PJL tidak berfungsi.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 12
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 4,
+    "subcategory": "PENERANGAN JALAN LINGKUNGAN",
+    "question_text": "Jumlah Penerangan Jalan Lingkungan (PJL) yang Tidak Berfungsi",
+    "operational_definition": "Penerangan Jalan Lingkungan (PJL) adalah penerangan jalan lingkungan yang memiliki lebar kurang dari 4 meter, terletak di kawasan pemukiman/perumahan. Perencanaan, pengadaan, pemasangan, pemeliharaan serta pembayaran rekeningnya dilakukan oleh Pemerintah Daerah sesuai kewenangannya atau swadaya warga. PJL yang tidak berfungsi seperti lampu tidak menyala, mati, pecah, dan sebagainya sehingga tidak mampu memberikan pencahayaan pada malam hari atau saat kondisi cuaca buruk",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 12
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 5,
+    "subcategory": "PENERANGAN JALAN GANG",
+    "question_text": "Total Penerangan Jalan Gang (PJG) berfungsi dan tidak berfungsi",
+    "operational_definition": "Penerangan Jalan Gang (PJG) adalah penerangan jalan yang dapat menerangi jalan gang yang memiliki lebar jalan kurang dari 2,5 meter yang terletak di kawasan pemukiman/perumahan. Perencanaan, pengadaan, pemasangan, pemeliharaan serta pembayaran rekeningnya dilakukan oleh Pemerintah Daerah sesuai kewenangannya atau swadaya warga. Total PJG adalah jumlah seluruh PJG berfungsi dan PJG tidak berfungsi",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 13
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 6,
+    "subcategory": "PENERANGAN JALAN GANG",
+    "question_text": "Jumlah Penerangan Jalan Gang (PJG) yang Tidak Berfungsi",
+    "operational_definition": "Penerangan Jalan Gang (PJG) adalah penerangan jalan yang dapat menerangi jalan gang yang memiliki lebar jalan kurang dari 2,5 meter yang terletak di kawasan pemukiman/perumahan. Perencanaan, pengadaan, pemasangan, pemeliharaan serta pembayaran rekeningnya dilakukan oleh Pemerintah Daerah sesuai kewenangannya atau swadaya warga. PJG yang tidak berfungsi seperti lampu tidak menyala, mati, pecah, dan sebagainya sehingga tidak mampu memberikan pencahayaan pada malam hari atau saat kondisi cuaca buruk",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 13
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 7,
+    "subcategory": "BANJIR DAN LONGSOR",
+    "question_text": "Jumlah Titik Banjir",
+    "operational_definition": "Titik banjir adalah titik genangan air yang memiliki tinggi 20 cm dari permukaan tanah dan berlangsung minimal selama 2 jam.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 13
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 8,
+    "subcategory": "BANJIR DAN LONGSOR",
+    "question_text": "Jumlah Titik Rawan Longsor",
+    "operational_definition": "Titik rawan longsor adalah area pada suatu wilayah yang memiliki potensi tanah longsor, pada umumnya berada di lereng curam, perbukitan, atau lembah sungai dengan tanah gembur, vegetasi minim (gundul), dan curah hujan tinggi. Ciri fisiknya meliputi tanah retak-retak, muncul mata air keruh baru, pohon/tiang miring, dan sering terjadi guguran batuan kecil. Ciri-ciri Utama Daerah Rawan Longsor: Topografi Curam: Lereng terjal dengan kemiringan >20 derajat, seringkali berada di perbukitan atau tepi tebing. Tanah Gembur/Tebal: Tanah tebal yang mudah meresap air namun tidak stabil (tanah liat/lempung) di atas batuan dasar. Vegetasi Minim: Lereng gundul atau sedikit pepohonan yang akarnya berfungsi mengikat tanah. Adanya Retakan: Terdapat retakan memanjang atau melingkar pada permukaan tanah/tebing, terutama di bagian atas. Tanda-tanda Fisik: Pohon atau tiang listrik miring, air sungai/sumur keruh tiba-tiba, dan adanya mata air baru di kaki lereng. Kondisi Lingkungan: Sering terjadi hujan deras dengan durasi lama, yang memicu kejenuhan tanah.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 14
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 9,
+    "subcategory": "KEBAKARAN DAN HUNIAN",
+    "question_text": "Jumlah Kejadian Kebakaran",
+    "operational_definition": "Kejadian Kebakaran yang tercatat di lingkungan RT dalam kurun waktu 6 bulan terakhir terlepas dari skala dan kerugian yang diakibatkan",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 14
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 10,
+    "subcategory": "KEBAKARAN DAN HUNIAN",
+    "question_text": "Jumlah Bangunan Tempat Tinggal",
+    "operational_definition": "Bangunan tempat tinggal adalah jumlah bangunan fisik yang digunakan sebagai tempat hunian atau tempat tinggal oleh rumah tangga, baik yang ditempati maupun yang tidak ditempati. Cakupan yang dihitung termasuk:rumah tinggal permanen, rumah semi permanen, rumah tidak permanen, rumah kosong (tidak dihuni sementara), apartemen, rumah susun, rumah deret. Perhitungan apartemen, rumah susun, rumah deret mengacu pada jumlah unit hunian.",
+    "data_coordination": "RT, RW, Dasawisma",
+    "source_page": 15
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 11,
+    "subcategory": "KEBAKARAN DAN HUNIAN",
+    "question_text": "Jumlah Rumah Tidak Layak Huni",
+    "operational_definition": "Rumah Tidak Layak Huni adalah rumah yang tidak memenuhi syarat dasar sebagai tempat tinggal yang aman, sehat, dan layak, dilihat dari kondisi bangunan, sanitasi, dan ketersediaan fasilitas dasar. Kriteria yang menjadi rujukan: Dinding dan/atau atap dalam kondisi rusak yang dapat membahayakan keselamatan penghuni seperti dinding/atap bolong. Dinding dan/atau atap terbuat dari bahan yang mudah rusak/lapuk; Lantai terbuat dari tanah, papan, bambu/semen, atau keramik dalam kondisi rusak; Tidak memiliki tempat mandi, cuci, dan kakus atau dalam kondisi rusak/ tidak berfungsi baik Luas lantai kurang dari 7,2 m2/orang Minimnya pencahayaan dan sirkulasi udara.",
+    "data_coordination": "RT, RW, Dasawisma, Posyandu",
+    "source_page": 15
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 12,
+    "subcategory": "BANGUNAN DI AREA BERISIKO",
+    "question_text": "Jumlah Bangunan di Area Sempadan Sungai",
+    "operational_definition": "Bangunan yang berada di area sempadan sungai adalah bangunan yang terletak di sekitar kanan dan kiri tepi sungai yang berpotensi menerima kerusakan yang disebabkan oleh bencana. Sungai memiliki lebar lebih dari 1 meter, tidak termasuk Got/Selokan/Branggang. Jika permukiman dan sungai sudah dipisahkan oleh tanggul atau jalan besar (jalan yg dapat dilewati oleh kendaraan roda 4 atau lebih), maka tidak dihitung.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 16
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 13,
+    "subcategory": "BANGUNAN DI AREA BERISIKO",
+    "question_text": "Jumlah Bangunan di Area Rel Kereta Api",
+    "operational_definition": "Bangunan yang berada di area sempadan rel KA adalah bangunan baik digunakan untuk tempat tinggal, usaha, dan bangunan permanen, semi permanen lainnya yang bukan dimiliki PT KAI yang berada di kawasan jalan rel kereta api aktif maupun tidak aktif.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 16
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 14,
+    "subcategory": "BANGUNAN DI AREA BERISIKO",
+    "question_text": "Jumlah Bangunan di Area Bawah Sutet",
+    "operational_definition": "Bangunan yang berada di area di bawah SUTET (Saluran Udara Tegangan Ekstra Tinggi) adalah bangunan yang berada di bawah lintasan jaringan dan tidak berada pada ruang bebas sutet.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 16
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 15,
+    "subcategory": "KOSTAN DAN KONTRAKAN",
+    "question_text": "Jumlah Bangunan Kostan/Kontrakan",
+    "operational_definition": "Bangunan Kostan/Kontrakan adalah bangunan fisik yang digunakan sebagai tempat tinggal sewa, baik seluruhnya maupun sebagian, yang dihitung berdasarkan unit bangunan tanpa memperhitungkan jumlah kamar atau penghuni (bisa per bulan, per semester, atau per tahun).",
+    "data_coordination": "RT, RW, Linmas, Dasawisma",
+    "source_page": 17
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 16,
+    "subcategory": "KOSTAN DAN KONTRAKAN",
+    "question_text": "Jumlah Kamar Kostan",
+    "operational_definition": "Jumlah Kamar Kostan adalah jumlah seluruh kamar yang disewakan untuk ditinggali dengan sejumlah pembayaran tertentu untuk setiap periode tertentu (bisa per bulan, per semester, atau per tahun) di wilayah RT setempat.",
+    "data_coordination": "RT, RW, Linmas, Dasawisma",
+    "source_page": 17
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 17,
+    "subcategory": "OLAHRAGA DAN LAHAN KOSONG",
+    "question_text": "Jumlah Sarana Olahraga",
+    "operational_definition": "Sarana olahraga adalah fasilitas/lapangan yang digunakan untuk kegiatan olahraga baik sesuai maupun tidak dengan persyaratan olahraga yang bersangkutan, termasuk yang digunakan untuk beberapa jenis olahraga. Termasuk sarana olahraga komersil maupun non komersil, dan kepemilikannya (pemerintah, swasta, pribadi) yang dapat digunakan oleh masyarakat RT setempat.",
+    "data_coordination": "RT, RW, Linmas, Karang Taruna",
+    "source_page": 17
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 18,
+    "subcategory": "OLAHRAGA DAN LAHAN KOSONG",
+    "question_text": "Jumlah lahan kosong",
+    "operational_definition": "Lahan kosong merupakan lahan yang sudah tidak dikelola selama lebih dari 5 tahun dan dapat dipergunakan untuk titik kumpul dan aktivitas lainnya minimal berukuran 50 meter persegi, dapat dimiliki oleh pribadi maupun institusi.",
+    "data_coordination": "RT, RW, Posyandu, Dasawisma, Linmas",
+    "source_page": 18
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 19,
+    "subcategory": "SANITASI DAN AIR BERSIH",
+    "question_text": "Jumlah Rumah yang Tidak Memiliki Septic Tank Pribadi/Komunal",
+    "operational_definition": "Rumah yang tidak memiliki septic tank pribadi/ komunal sebagai tempat saluran akhir tinja dari rumah tangga, contoh membuang tinja ke selokan, lubang tanah, sungai dsb. Tidak termasuk yang tempat pembuangannya terhubung pipa limbah PDAM atau BUDP.",
+    "data_coordination": "RT, RW, Linmas, Dasawisma, Posyandu",
+    "source_page": 18
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 20,
+    "subcategory": "SANITASI DAN AIR BERSIH",
+    "question_text": "Jumlah MCK Umum",
+    "operational_definition": "MCK (Mandi, Cuci, Kakus) umum adalah fasilitas MCK yang dipakai bersama oleh warganya yang belum memiliki akses sanitasi secara layak di tempat tinggalnya, dapat dibangun oleh pemerintah/swadaya atau pihak lain.",
+    "data_coordination": "RT, RW, Linmas, Dasawisma, Posyandu",
+    "source_page": 18
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 21,
+    "subcategory": "SANITASI DAN AIR BERSIH",
+    "question_text": "Sumber Air Bersih Utama",
+    "operational_definition": "Sumber Air Utama yang mayoritas digunakan oleh warga setempat 1. PDAM/Leding 2. Air Tanah (Sumur Bor/Pompa/ Sibel) 3. Mata air 4. Air Sungai 5. Air isi ulang/kemasan",
+    "data_coordination": "RT, RW, Linmas, Dasawisma, Posyandu",
+    "source_page": 18
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 22,
+    "subcategory": "PEMILAHAN SAMPAH DAN TPS",
+    "question_text": "Jumlah Rumah yang Memilah Sampah",
+    "operational_definition": "Jumlah Rumah yang telah Melakukan Pemilahan Sampah Organik dan Sampah Non Organik",
+    "data_coordination": "RT, RW, Gaslah",
+    "source_page": 19
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 23,
+    "subcategory": "PEMILAHAN SAMPAH DAN TPS",
+    "question_text": "Jumlah Tempat Pembuangan Sementara (TPS) per RT",
+    "operational_definition": "TPS per RT adalah Tempat penampungan sampah sementara sebelum sampah-sampah tersebut dikirim menuju tempat pengolahan sampah (TPST/TPS 3R) atau tempat pembuangan sampah akhir (TPA) yang terletak di kawasan RT.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 19
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 24,
+    "subcategory": "PENGOLAHAN SAMPAH",
+    "question_text": "Sarana Pengolahan Sampah Organik Aktif",
+    "operational_definition": "Keberadaan Sarana Pengolahan Sampah Organik Aktif di RT setempat. Sarana Pengolahan Sampah Organik adalah fasilitas atau perangkat yang digunakan untuk memproses sampah yang mudah terurai secara biologis, seperti sisa makanan, daun, atau limbah kebun, menjadi produk yang lebih bermanfaat, seperti kompos, biogas, atau pakan ternak. Contoh: komposter, biodigester, pengering/pencacah sampah organik, budidaya magot.",
+    "data_coordination": "RT, RW, Gaslah",
+    "source_page": 19
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 25,
+    "subcategory": "PENGOLAHAN SAMPAH",
+    "question_text": "Sarana Pengolahan Sampah Anorganik Aktif",
+    "operational_definition": "Keberadaan Sarana Pengolahan Sampah Anorganik Aktif di RT setempat. Sarana Pengolahan Sampah Anorganik adalah fasilitas atau perangkat yang digunakan untuk memilah, membersihkan, memperkecil volume, atau mendaur ulang sampah yang tidak mudah terurai seperti plastik, kertas, logam, dan kaca agar dapat digunakan kembali atau dimanfaatkan secara ekonomi. Contoh: mesin press plastik, pencacah botol, gudang bank sampah, alat pemilah.",
+    "data_coordination": "RT, RW, Gaslah",
+    "source_page": 20
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 26,
+    "subcategory": "PENGOLAHAN SAMPAH",
+    "question_text": "Sarana Pengolahan Sampah Residu",
+    "operational_definition": "Keberadaan Sarana Pengolahan Sampah Residu di RT setempat. Sarana Pengolahan Sampah Residu adalah fasilitas atau perangkat yang digunakan untuk menangani sisa sampah yang tidak dapat diolah kembali secara ekonomi maupun biologis, sehingga membutuhkan pengelolaan khusus seperti insinerasi, pengeringan, pengemasan tertutup, atau penyimpanan sementara sebelum dibuang ke TPA. Contoh: tempat penyimpanan residu tertutup, alat pengering residu.",
+    "data_coordination": "RT, RW, Gaslah",
+    "source_page": 20
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 27,
+    "subcategory": "JALAN GANG DAN JALAN RUSAK",
+    "question_text": "Jumlah Jalan Gang",
+    "operational_definition": "Jalan Gang adalah jalan yg memiliki lebar kurang dari 2,5 meter, memiliki nama gang dan dilalui umum.",
+    "data_coordination": "RT, RW, Linmas, Posyandu",
+    "source_page": 21
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 28,
+    "subcategory": "JALAN GANG DAN JALAN RUSAK",
+    "question_text": "Jumlah Titik Jalan Gang Rusak",
+    "operational_definition": "Titik jalan gang yang rusak yaitu titik kerusakan pada jalan yang mempunyai lebar jalan kurang dari 2,5 meter (bisa lebih dari satu titik kerusakan). Contoh kerusakan: jalan berlubang, jalan tidak rata, jalan retak, mengganggu akses kendaraan atau pejalan kaki.",
+    "data_coordination": "RT, RW, Linmas, Posyandu",
+    "source_page": 21
+  },
+  {
+    "category": "Perumahan dan Pemukiman",
+    "source_number": 29,
+    "subcategory": "JALAN GANG DAN JALAN RUSAK",
+    "question_text": "Jumlah Titik Jalan Rusak",
+    "operational_definition": "Titik jalan lingkungan yang rusak adalah titik kerusakan pada jalan lingkungan yaitu jalan yang mempunyai lebar jalan kurang dari 4 meter (bisa lebih dari satu titik kerusakan). Contoh kerusakan: jalan berlubang, jalan tidak rata, jalan retak, mengganggu akses kendaraan atau pejalan kaki.",
+    "data_coordination": "RT, RW, Linmas, Posyandu",
+    "source_page": 21
+  },
+  {
+    "category": "Sosial",
+    "source_number": 1,
+    "subcategory": "IBU HAMIL DAN STUNTING",
+    "question_text": "Jumlah Ibu hamil",
+    "operational_definition": "Jumlah ibu hamil (terhitung mulai dari usia kehamilan 1 minggu sampai sebelum persalinan) pada saat pendataan per 1 Oktober 2026",
+    "data_coordination": "Dasawisma, Posyandu",
+    "source_page": 22
+  },
+  {
+    "category": "Sosial",
+    "source_number": 2,
+    "subcategory": "IBU HAMIL DAN STUNTING",
+    "question_text": "Jumlah Anak Stunting",
+    "operational_definition": "Anak stunting adalah anak balita (0–59 bulan) yang mengalami gangguan pertumbuhan yang ditandai dengan panjang badan atau tinggi badan menurut umur berada di bawah minus dua standar deviasi (< -2 SD) dari median standar pertumbuhan anak WHO.",
+    "data_coordination": "Posyandu, Puskesmas",
+    "source_page": 22
+  },
+  {
+    "category": "Sosial",
+    "source_number": 3,
+    "subcategory": "ANAK RENTAN",
+    "question_text": "Jumlah Anak Yatim/Piatu/Yatim Piatu di Luar Panti Asuhan",
+    "operational_definition": "Jumlah anak yatim/piatu/yatim piatu usia 6-18 tahun (usia sekolah) yang tidak tinggal/tidak berada/tidak diurus oleh panti asuhan. Tidak termasuk anak yang memiliki orang tua sambung baik ayah/ibu atau keduanya.",
+    "data_coordination": "Dasawisma, Posyandu",
+    "source_page": 22
+  },
+  {
+    "category": "Sosial",
+    "source_number": 4,
+    "subcategory": "ANAK RENTAN",
+    "question_text": "Jumlah Anak Jalanan",
+    "operational_definition": "Anak jalanan yang dimaksud adalah anak usia sekolah (6-18 tahun) yang bertempat tinggal di RT setempat yang menghabiskan sebagian besar waktu di jalan (baik di jalanan sekitar RT atau lokasi lain) melakukan aktivitas ekonomi atau non ekonomi. Contoh: pengamen, asongan, manusia silver dan sebagainya",
+    "data_coordination": "Karang Taruna, Linmas",
+    "source_page": 22
+  },
+  {
+    "category": "Sosial",
+    "source_number": 5,
+    "subcategory": "ANAK RENTAN",
+    "question_text": "Jumlah Anak Tidak Bersekolah (SD/SMP/SMA)",
+    "operational_definition": "Anak Tidak Bersekolah adalah anak usia sekolah (6-18 tahun) dengan status partisipasi sekolahnya adalah tidak pernah bersekolah, atau sudah pernah bersekolah dan saat ini tidak bersekolah lagi pada jenjang SD/SMP/SMA. Tidak termasuk home schooling. Contoh: 1) anak yang tidak pernah bersekolah sama sekali pada jenjang SD, 2) anak usia sekolah 15 tahun, lulus SD namun tidak melanjutkan ke jenjang SMP/sederajat, 3) anak usia sekolah 17 tahun, lulus SD dan SMP, namun tidak melanjutkan ke jenjang SMA/sederajat",
+    "data_coordination": "Dasawisma",
+    "source_page": 23
+  },
+  {
+    "category": "Sosial",
+    "source_number": 6,
+    "subcategory": "LANSIA DAN DISABILITAS",
+    "question_text": "Jumlah Lansia Tanpa Pendamping",
+    "operational_definition": "Lansia Tanpa Pendamping adalah seseorang yang telah mencapai usia 60 tahun ke atas, tinggal sendiri/ tidak ada keluarga yang mendampingi (keberadaan keluarga yg tidak jelas, tidak pernah ditengok dan sebagainya) atau anggota keluarga tunggal.",
+    "data_coordination": "Dasawisma",
+    "source_page": 23
+  },
+  {
+    "category": "Sosial",
+    "source_number": 7,
+    "subcategory": "LANSIA DAN DISABILITAS",
+    "question_text": "Jumlah Lansia Miskin dan Terlantar",
+    "operational_definition": "Lansia Miskin dan Terlantar adalah seseorang yang telah mencapai usia 60 tahun ke atas, masuk dalam kategori miskin dan tidak ada keluarga yang mendampingi (keberadaan keluarga yg tidak jelas, tidak pernah ditengok dan sebagainya).",
+    "data_coordination": "Dasawisma",
+    "source_page": 23
+  },
+  {
+    "category": "Sosial",
+    "source_number": 8,
+    "subcategory": "LANSIA DAN DISABILITAS",
+    "question_text": "Jumlah Warga Penyandang Disabilitas",
+    "operational_definition": "Warga Penyandang Disabilitas adalah setiap orang yang mengalami keterbatasan fisik, intelektual, mental, dan/atau sensorik dalam jangka waktu lama yang dalam berinteraksi dengan lingkungan dapat mengalami hambatan dan kesulitan untuk berpartisipasi secara penuh dan efektif dengan warga negara lainnya berdasarkan kesamaan hak",
+    "data_coordination": "Dasawisma, Posyandu, RBM",
+    "source_page": 24
+  },
+  {
+    "category": "Sosial",
+    "source_number": 9,
+    "subcategory": "BANTUAN SOSIAL DAN JKN",
+    "question_text": "Jumlah Kepala Keluarga Penerima Bantuan Sosial Tunai",
+    "operational_definition": "Kepala keluarga penerima bantuan sosial tunai adalah kepala keluarga tergolong miskin, tidak mampu, dan/atau rentan terhadap risiko sosial yang mendapatkan manfaat/bantuan berupa uang secara rutin/ berkala/ sewaktu-waktu dari Pemerintah maupun pihak lain. Contoh bantuan tunai adalah PKH, PIP, BLT, bansos daerah tunai dan sebagainya.",
+    "data_coordination": "Dasawisma, Posyandu, Pendamping PKH",
+    "source_page": 24
+  },
+  {
+    "category": "Sosial",
+    "source_number": 10,
+    "subcategory": "BANTUAN SOSIAL DAN JKN",
+    "question_text": "Jumlah Kepala Keluarga Penerima Bantuan Sosial Non-Tunai",
+    "operational_definition": "Kepala keluarga penerima bantuan sosial non-tunai adalah kepala keluarga tergolong miskin, tidak mampu, dan/atau rentan terhadap risiko sosial yang mendapatkan manfaat/bantuan berupa barang secara rutin/ berkala/ sewaktu-waktu dari Pemerintah maupun pihak lain. Contoh bantuan non tunai adalah BPNT, PBI JK, bansos daerah non tunai dan sebagainya",
+    "data_coordination": "Dasawisma, Posyandu, Pendamping PKH",
+    "source_page": 25
+  },
+  {
+    "category": "Sosial",
+    "source_number": 11,
+    "subcategory": "PENGANGGURAN DAN KRIMINALITAS",
+    "question_text": "Jumlah Warga yang tidak bekerja",
+    "operational_definition": "Warga yang tidak bekerja adalah warga usia 15 tahun keatas yang tidak memiliki pekerjaan, sedang mempersiapkan usaha/pekerjaan baru, tidak mencari pekerjaan karena merasa tidak mungkin mendapat pekerjaan, termasuk Kepala Keluarga Perempuan yang tidak memiliki penghasilan dan pekerjaan.Tidak termasuk yang masih sekolah, sedang kuliah, pensiunan, ibu rumah tangga, freelance/pekerja paruh waktu, ojek online dan buruh harian/asisten Rumah Tangga.",
+    "data_coordination": "RT, RW, Dasawisma",
+    "source_page": 25
+  },
+  {
+    "category": "Sosial",
+    "source_number": 12,
+    "subcategory": "PENGANGGURAN DAN KRIMINALITAS",
+    "question_text": "Jumlah Kasus Kriminalitas",
+    "operational_definition": "Kasus Kriminalitas adalah semua tindakan kejahatan dan pelanggaran yang dapat diancam dengan hukuman berdasarkan KUHP yang mengenai diri pribadi seseorang dan harta bendanya, misalnya penipuan, pencurian, pencurian dengan kekerasan, penganiayaan, pelecehan seksual dll (baik dilaporkan maupun tidak dilaporkan ke pihak berwenang kepolisian).",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 26
+  },
+  {
+    "category": "Sosial",
+    "source_number": 13,
+    "subcategory": "BANTUAN SOSIAL DAN JKN",
+    "question_text": "Jumlah Warga yang mempunyai JKN/BPJS Kesehatan Aktif",
+    "operational_definition": "Jumlah warga yang mempunyai JKN/BPJS Kesehatan Aktif adalah jumlah warga yang tercatat sebagai peserta aktif (per 1 Oktober 2026) dalam Program Jaminan Kesehatan Nasional (JKN) yang diselenggarakan oleh BPJS Kesehatan, baik sebagai peserta Penerima Bantuan Iuran (PBI) maupun bukan PBI (mandiri).",
+    "data_coordination": "RT, RW, Posyandu, Dasawisma",
+    "source_page": 26
+  },
+  {
+    "category": "Kependudukan",
+    "source_number": 1,
+    "subcategory": "JUMLAH WARGA",
+    "question_text": "Jumlah Kepala Keluarga",
+    "operational_definition": "Jumlah seluruh penduduk yang tercatat atau berstatus sebagai Kepala Keluarga dalam Kartu Keluarga (KK) pada wilayah RT/RW yang bersangkutan pada saat pendataan.",
+    "data_coordination": "RT, RW, Dasawisma",
+    "source_page": 27
+  },
+  {
+    "category": "Kependudukan",
+    "source_number": 2,
+    "subcategory": "JUMLAH WARGA",
+    "question_text": "Jumlah Warga",
+    "operational_definition": "Jumlah seluruh warga yang tinggal sehari-hari di RT tersebut (baik WNI maupun WNA) secara defacto (dalam kenyataannya) termasuk: 1. Warga tidak berKTP setempat tetapi berdomisili lebih dari 6 bulan (non permanen) 2. Warga setempat ber-KTP Kota Bandung meskipun bekerja di luar daerah (misal pulang seminggu sekali atau sebulan sekali) *Jika warga memiliki KK/KTP setempat (Kota Bandung) tetapi sudah tidak tinggal di alamat setempat, maka tidak dihitung.",
+    "data_coordination": "RT, RW, Dasawisma",
+    "source_page": 27
+  },
+  {
+    "category": "Kependudukan",
+    "source_number": 3,
+    "subcategory": "JUMLAH WARGA",
+    "question_text": "Jumlah Warga asing",
+    "operational_definition": "Warga Asing adalah warga yang bukan Warga Negara Indonesia yang sudah tinggal/ berdomisili minimal 6 bulan",
+    "data_coordination": "RT, RW, Dasawisma",
+    "source_page": 28
+  },
+  {
+    "category": "Kependudukan",
+    "source_number": 4,
+    "subcategory": "JUMLAH WARGA",
+    "question_text": "Jumlah Warga non-permanen",
+    "operational_definition": "Warga Non Permanen adalah warga tidak berKTP setempat tetapi berdomisili lebih dari 6 bulan Contoh: penghuni kost/ kontrakan, warga pendatang",
+    "data_coordination": "RT, RW, Dasawisma",
+    "source_page": 28
+  },
+  {
+    "category": "Kependudukan",
+    "source_number": 5,
+    "subcategory": "KELAHIRAN DAN USIA",
+    "question_text": "Jumlah Kelahiran di tahun 2025-2026",
+    "operational_definition": "Jumlah Kelahiran adalah jumlah bayi lahir pada 2025 sampai 1 Oktober 2026 yang orangtuanya berdomisili di RT setempat minimal 6 bulan.",
+    "data_coordination": "RT, RW, Dasawisma, Posyandu",
+    "source_page": 28
+  },
+  {
+    "category": "Kependudukan",
+    "source_number": 6,
+    "subcategory": "KELAHIRAN DAN USIA",
+    "question_text": "Jumlah Anak balita",
+    "operational_definition": "Jumlah anak balita yang berusia 0- 59 bulan pada saat pendataan per 1 Oktober 2026",
+    "data_coordination": "RT, RW, Dasawisma, Posyandu",
+    "source_page": 28
+  },
+  {
+    "category": "Kependudukan",
+    "source_number": 7,
+    "subcategory": "KELAHIRAN DAN USIA",
+    "question_text": "Jumlah Remaja putri (10-19 tahun)",
+    "operational_definition": "Jumlah remaja putri berusia 10-19 tahun pada saat pendataan per 1 Oktober 2026",
+    "data_coordination": "RT, RW, Dasawisma",
+    "source_page": 29
+  },
+  {
+    "category": "Kependudukan",
+    "source_number": 8,
+    "subcategory": "KEMATIAN",
+    "question_text": "Jumlah Warga ber-KTP setempat yang Meninggal dalam Waktu 6 Bulan Terakhir",
+    "operational_definition": "Warga yang ber-KTP setempat yang meninggal dalam kurun waktu 6 bulan terakhir, terhitung sampai 1 Oktober 2026",
+    "data_coordination": "RT, RW, Dasawisma",
+    "source_page": 29
+  },
+  {
+    "category": "Kependudukan",
+    "source_number": 9,
+    "subcategory": "KEMATIAN",
+    "question_text": "Jumlah Warga Non Permanen yang meninggal dalam Waktu 6 Bulan Terakhir",
+    "operational_definition": "Warga non permanen (tidak berKTP setempat tetapi berdomisili lebih dari 6 bulan) yang meninggal dalam kurun waktu 6 bulan terakhir, terhitung sampai 1 Oktober 2026",
+    "data_coordination": "RT, RW, Dasawisma",
+    "source_page": 29
+  },
+  {
+    "category": "Komunitas",
+    "source_number": 1,
+    "subcategory": "KELOMPOK DAN ORGANISASI",
+    "question_text": "Jumlah Kelompok Urban Farming / Buruan SAE Aktif",
+    "operational_definition": "Kelompok Urban Farming/ Buruan SAE aktif adalah kelompok yang melakukan kegiatan berkebun, bercocok tanam di lahan terbatas/lahan mati baik sudah terdaftar di Dinas Ketahanan Pangan dan Pertanian maupun belum terdaftar dan masih beroperasional pada 1 Oktober 2026.",
+    "data_coordination": "RT, RW, Dasawisma",
+    "source_page": 30
+  },
+  {
+    "category": "Komunitas",
+    "source_number": 2,
+    "subcategory": "KELOMPOK DAN ORGANISASI",
+    "question_text": "Jumlah Kantor Sekretariat Organisasi Kemasyarakatan aktif (selain LPM, Karang Taruna dan Parpol)",
+    "operational_definition": "Kantor Sekretariat organisasi kemasyarakatan yang aktif adalah sekretariat organisasi kemasyarakatan aktif bersifat formal maupun informal selain LPM, Karang Taruna dan Parpol. Contoh HMI, KNPI, GMNI, dsb.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 30
+  },
+  {
+    "category": "Komunitas",
+    "source_number": 3,
+    "subcategory": "KEAMANAN LINGKUNGAN",
+    "question_text": "Jumlah Linmas/Petugas Keamanan Lingkungan",
+    "operational_definition": "Linmas/petugas keamanan lingkungan adalah satuan perlindungan masyarakat, pemeliharaan keamanan dan ketertiban umum yang dibentuk oleh kelurahan maupun swadaya, digaji atau sukarela/tanpa digaji yang bertugas di RT setempat, termasuk di dalamnya satpam cluster/komplek/realestate; tidak termasuk satpam di kantor/lembaga/ pertokoan. jika linmas bertugas di lebih dari 1 RT, maka jumlah diputuskan oleh Ketua RW setempat.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 31
+  },
+  {
+    "category": "Komunitas",
+    "source_number": 4,
+    "subcategory": "KEAMANAN LINGKUNGAN",
+    "question_text": "Jumlah Poskamling Aktif",
+    "operational_definition": "Poskamling aktif adalah tempat penjaga keamanan ketertiban masyarakat (kamtibmas) di wilayah sekitar biasanya terdapat bangunan fisik, personil dan aktivitas terjadwal.",
+    "data_coordination": "RT, RW, Linmas",
+    "source_page": 31
+  }
+]
